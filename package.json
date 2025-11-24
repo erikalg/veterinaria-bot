@@ -1,0 +1,16 @@
+{
+  "name": "veterinaria-sabuesos-bot",
+  "version": "1.0.0",
+  "description": "Chatbot WhatsApp para Veterinaria Sabuesos usando Baileys",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@adiwajshing/baileys": "^4.6.0",
+    "pino": "^8.0.0",
+    "qrcode-terminal": "^0.12.0",
+    "luxon": "^3.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
